@@ -110,7 +110,7 @@ export default function HomePage() {
               Lun – Ven
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-ink">
-              Plage de Géraudot (fiche Google) et tournée des villages : vendredi soir à côté de la halle de Lesmont.
+              Plage de Géraudot et tournée des villages : vendredi soir à côté de la halle de Lesmont.
             </p>
             <Link
               href="/emplacements"

@@ -141,12 +141,6 @@ export default function AProposPage() {
                 </dt>
                 <dd className="text-charcoal">{BUSINESS.legal.headquarters}</dd>
               </div>
-              <div>
-                <dt className="text-xs font-semibold uppercase tracking-[0.1em] text-muted">
-                  Page Facebook
-                </dt>
-                <dd className="text-charcoal">[À VÉRIFIER]</dd>
-              </div>
             </dl>
           </div>
         </div>

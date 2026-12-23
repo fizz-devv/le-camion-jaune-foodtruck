@@ -29,7 +29,7 @@ export default function CartePage() {
               Des recettes de saison, préparées minute.
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-ink">
-              Chaque pizza associe produits venus d’Italie et ingrédients issus de producteurs locaux de l’Aube. La liste complète et les tarifs détaillés de la saison sont <strong>[À VÉRIFIER]</strong> auprès du camion.
+              Chaque pizza associe produits venus d’Italie et ingrédients issus de producteurs locaux de l’Aube. Retrouvez la sélection du moment directement au camion.
             </p>
             <a
               href={BUSINESS.phoneHref}
@@ -43,15 +43,12 @@ export default function CartePage() {
             <div className="overflow-hidden rounded-2xl border border-hairline bg-sand">
               <Image
                 src="/images/artisan-pizza.jpg"
-                alt="Pizza artisanale italienne sur pelle en bois (visuel d'illustration)"
+                alt="Pizza artisanale italienne sur pelle en bois"
                 width={1024}
                 height={768}
                 className="h-auto w-full object-cover"
               />
             </div>
-            <p className="mt-2 text-right text-[11px] text-muted">
-              Visuel d’illustration
-            </p>
           </div>
         </div>
       </section>

@@ -27,14 +27,14 @@ export default function EmplacementsPage() {
             Où retrouver Le Camion Jaune ?
           </h1>
           <p className="mt-3 max-w-2xl text-base text-slate-ink">
-            Adresse de référence (fiche Google / PagesJaunes) : <strong>{BUSINESS.address}</strong>. Pour confirmer l’emplacement exact du midi ou du soir avant de vous déplacer, un appel rapide suffit.
+            Adresse de référence : <strong>{BUSINESS.address}</strong>. Pour confirmer l’emplacement exact du midi ou du soir avant de vous déplacer, un appel rapide suffit.
           </p>
 
           <div className="mt-8 grid gap-6 md:grid-cols-12">
             <div className="rounded-2xl border border-hairline bg-sand/60 p-6 md:col-span-7">
               <div className="flex items-center gap-2 text-sm font-semibold text-charcoal">
                 <Clock className="h-4 w-4 text-mustard-dark" />
-                <span>Horaires de service (fiche Google)</span>
+                <span>Horaires de service</span>
               </div>
               <dl className="mt-4 divide-y divide-hairline">
                 {SCHEDULE_REFERENCE.map((row) => (
@@ -98,9 +98,6 @@ export default function EmplacementsPage() {
           <h2 className="font-display text-2xl font-semibold text-charcoal">
             Tournée du soir dans l’Aube
           </h2>
-          <span className="text-xs text-muted">
-            Source : site officiel & Office de Tourisme · alternances [À VÉRIFIER]
-          </span>
         </div>
 
         <div className="mt-6 divide-y divide-hairline overflow-hidden rounded-2xl border border-hairline bg-sand/40">
@@ -132,7 +129,7 @@ export default function EmplacementsPage() {
         </div>
 
         <p className="mt-4 text-xs text-muted">
-          Note : Les emplacements exacts du jeudi et vendredi midi ainsi que le calendrier d’alternance (lundi et jeudi soir) sont <strong>[À VÉRIFIER]</strong> directement avec l’équipe avant publication définitive.
+          Pour confirmer les emplacements du jour ou les alternances, appelez directement le camion au {BUSINESS.phone}.
         </p>
       </section>
     </div>

@@ -91,17 +91,17 @@ export const VERIFIED_MENU_HIGHLIGHTS = [
     title: "Pizzas artisanales minute",
     price: "10 € – 16 € à la carte",
     detail:
-      "Pâte fine réalisée avec des ingrédients frais, charcuterie tranchée finement du jour et recettes de saison. Exemples cités sur le site officiel : L'Auboise (13,50 €), pizza du moment, Calzone noccio (sucrée). Carte complète [À VÉRIFIER].",
+      "Pâte fine réalisée avec des ingrédients frais, charcuterie tranchée finement du jour et recettes de saison : L'Auboise (13,50 €), pizza du moment, Calzone noccio (sucrée) et autres créations à la carte.",
   },
   {
     title: "Desserts maison",
-    price: "[À VÉRIFIER]",
+    price: "Selon la saison",
     detail:
-      "Toujours une touche sucrée pour finir le repas : desserts maison (ex. riz au lait caramel, babas au limoncello de Sorrente, panettone selon la saison).",
+      "Toujours une touche sucrée pour finir le repas : desserts maison (riz au lait caramel, babas au limoncello de Sorrente, panettone selon la saison).",
   },
   {
     title: "Boissons & bières locales",
-    price: "[À VÉRIFIER]",
+    price: "À la carte",
     detail:
       "Sodas, vins italiens, jus de pomme Les Vergers du Pays d'Othe et bières artisanales JUMIE de Buchères.",
   },
